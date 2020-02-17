@@ -8,7 +8,7 @@ You can't do anything without an Ingress account. You will need to download Ingr
 How you do this depends if you are going to do it on mobile or desktop.\
 **PC or Mac:** Install [Tampermonkey](https://tampermonkey.net/) and then install [IITC-CE](https://iitc.modos189.ru/build/release/total-conversion-build.user.js)\
 **Android:** Install [IITC-CE Mobile](https://play.google.com/store/apps/details?id=org.exarhteam.iitc_mobile)\
-**iOS:** Install [IITC Mobile](https://apps.apple.com/es/app/iitc-mobile/id1032695947)\
+**iOS:** Install [IITC Mobile](https://apps.apple.com/es/app/iitc-mobile/id1032695947)
 
 ### Step 3—Install Pogo Tools
 The [Pogo Tools script](https://gitlab.com/AlfonsoML/pogo-s2/) makes your new IITC map PokemonGo friendly. It is somewhat different to install in a desktop browser vs the mobile IITC aps.\
