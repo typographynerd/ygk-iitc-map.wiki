@@ -13,7 +13,7 @@ How you do this depends if you are going to do it on mobile or desktop.\
 ### Step 3—Install Pogo Tools
 The [Pogo Tools script](https://gitlab.com/AlfonsoML/pogo-s2/) makes your new IITC map PokemonGo friendly. It is somewhat different to install in a desktop browser vs the mobile IITC aps.\
 **Desktop Install:** click [here](https://gitlab.com/AlfonsoML/pogo-s2/raw/master/s2check.user.js?inline=false) and the script should open in Tampermonkey and prompt you to install it.\
-**Mobile Device Install:** for Android and iOS installs, go to [this page](https://gitlab.com/AlfonsoML/pogo-s2/) and scroll down to the **Install** instructions. There is a different link to use for Android vs iOS. However, once installed, it is set up in a similar way.\
+**Mobile Device Install:** for Android and iOS installs, go to [this page](https://gitlab.com/AlfonsoML/pogo-s2/) and scroll down to the **Install** instructions. There is a different link to use for Android vs iOS. However, once installed, it is set up in a similar way.
 
 ### Step 4—Import the JSON file
 Now you are ready to use the [JSON file](https://github.com/typographynerd/ygk-iitc-map/blob/master/IITC-pogo.json) of Pokestops and Gyms available in this repository, following the instructions on the [front page](https://github.com/typographynerd/ygk-iitc-map). 
