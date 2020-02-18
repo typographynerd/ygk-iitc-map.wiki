@@ -1,5 +1,5 @@
 ## Looking to Make Your Own Map?
-There is a fantastic and detailed wiki on how to set up your own IITC map for making the most of your nominations for PokemonGO. It is available [here](https://gitlab.com/AlfonsoML/pogo-s2/-/wikis/How-to-add-new-PoI-to-your-city" target="_blank).
+There is a fantastic and detailed wiki on how to set up your own IITC map for making the most of your nominations for PokemonGO. It is available [here](https://gitlab.com/AlfonsoML/pogo-s2/-/wikis/How-to-add-new-PoI-to-your-city).
 
 If you want a brief description of how to get started, take a look at our [Getting Started wiki page](https://github.com/typographynerd/ygk-iitc-map/wiki/1.-Getting-Started).
 
