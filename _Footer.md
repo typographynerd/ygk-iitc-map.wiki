@@ -1,1 +1,1 @@
-Questions? [Join our Discord Community](https://ygkpogo.ca/discord)! ![](https://cdn.discordapp.com/icons/340902500829888523/11baf7ff3f4f7a390788ec8bd69d4a97.webp?size=256)
+Questions? [Join our Discord Community](https://ygkpogo.ca/discord)! ![](https://cdn.discordapp.com/icons/340902500829888523/11baf7ff3f4f7a390788ec8bd69d4a97.webp?size=64)
